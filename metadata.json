@@ -1,0 +1,6 @@
+{
+  "name": "Generation Bridge",
+  "description": "Explore and bridge communication gaps, slang, and cultural insights across generations (Gen Alpha, Gen Z, Millennials, Gen X, and Boomers) with an AI-powered slang translator, quiz, and generational advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
